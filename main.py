@@ -37,10 +37,13 @@ Kanallar_menyu = InlineKeyboardMarkup(
         [InlineKeyboardButton(text='Tasdiqlaw',callback_data='tasdiqlaw')]
     ]
 )
+import os
+from dotenv import load_dotenv
+load_dotenv()
+
+bottoken = os.getenv("Token")
 
 
-
-bottoken = '8730712509:AAGlAKkPBUhZjwHT2nN4Wj1-YndsIA8S7CU'
 bot = Bot(token=bottoken)
 dp = Dispatcher()
 
